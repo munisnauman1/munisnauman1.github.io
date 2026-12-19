@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resume overview and professional contact page for Munis Nauman.">
+    <title>Resume &amp; Contact | Munis Nauman</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="transformation.html">Transformation Portfolio</a>
+            <a href="crm-ai.html">CRM &amp; AI Solutions</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="contact.html" aria-current="page">Resume &amp; Contact</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Professional resume overview -->
+        <section class="hero" aria-labelledby="contact-heading">
+            <p class="eyebrow">Professional profile | Skills | Contact</p>
+            <h1 id="contact-heading">Resume &amp; Contact</h1>
+            <p>My professional background combines CRM product ownership, business analysis, stakeholder engagement, and enterprise platform delivery. This website presents selected projects and capabilities without naming individual employers.</p>
+        </section>
+
+        <section class="content-section" aria-labelledby="resume-heading">
+            <h2 id="resume-heading">Resume Overview</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Product &amp; Delivery</h3>
+                    <ul>
+                        <li>Product roadmaps and backlog prioritization</li>
+                        <li>Business requirements and user stories</li>
+                        <li>Agile delivery and stakeholder alignment</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Platforms &amp; Transformation</h3>
+                    <ul>
+                        <li>Salesforce and enterprise CRM</li>
+                        <li>Integrations and data migration</li>
+                        <li>Revenue, service, and customer experience processes</li>
+                    </ul>
+                </article>
+            </div>
+            <p>Explore the <a href="transformation.html">Transformation Portfolio</a>, <a href="crm-ai.html">CRM &amp; AI Solutions</a>, and <a href="certifications.html">Certifications</a> for more details.</p>
+        </section>
+
+        <!-- Accessible form layout demonstration. No backend is connected. -->
+        <section class="content-section" aria-labelledby="form-heading">
+            <h2 id="form-heading">Contact Form Layout</h2>
+            <p>This is a demonstration of an accessible contact form layout. It does not send or store messages.</p>
+            <form class="contact-form" action="#" method="get" onsubmit="return false;">
+                <label for="visitor-name">Name</label>
+                <input id="visitor-name" name="visitor-name" type="text" autocomplete="name" required>
+
+                <label for="visitor-email">Email</label>
+                <input id="visitor-email" name="visitor-email" type="email" autocomplete="email" required>
+
+                <label for="visitor-message">Message</label>
+                <textarea id="visitor-message" name="visitor-message" rows="5" required></textarea>
+
+                <button class="button" type="button" disabled aria-describedby="form-note">Sending unavailable in this demo</button>
+                <p id="form-note">This form is a visual demonstration only. No message will be transmitted.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Munis Nauman | Professional Portfolio</p>
+    </footer>
+</body>
+</html>
